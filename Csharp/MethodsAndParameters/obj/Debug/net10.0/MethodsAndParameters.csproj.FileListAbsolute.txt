@@ -1,0 +1,14 @@
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\bin\Debug\net10.0\MethodsAndParameters.exe
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\bin\Debug\net10.0\MethodsAndParameters.deps.json
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\bin\Debug\net10.0\MethodsAndParameters.runtimeconfig.json
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\bin\Debug\net10.0\MethodsAndParameters.dll
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\bin\Debug\net10.0\MethodsAndParameters.pdb
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\obj\Debug\net10.0\MethodsAndParameters.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\obj\Debug\net10.0\MethodsAndParameters.AssemblyInfoInputs.cache
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\obj\Debug\net10.0\MethodsAndParameters.AssemblyInfo.cs
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\obj\Debug\net10.0\MethodsAndParameters.csproj.CoreCompileInputs.cache
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\obj\Debug\net10.0\MethodsAndParameters.dll
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\obj\Debug\net10.0\refint\MethodsAndParameters.dll
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\obj\Debug\net10.0\MethodsAndParameters.pdb
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\obj\Debug\net10.0\MethodsAndParameters.genruntimeconfig.cache
+C:\Users\kiell\Desktop\Prac\Csharp\MethodsAndParameters\obj\Debug\net10.0\ref\MethodsAndParameters.dll
